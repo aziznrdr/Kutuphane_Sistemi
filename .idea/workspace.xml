@@ -1,0 +1,100 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="SELECTIVE" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="380af771-3f25-4e4f-8e60-bf391203911a" name="Changes" comment="">
+      <change afterPath="$PROJECT_DIR$/Kutuphane_Sistemi/.gitattributes" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Kutuphane_Sistemi/.gitignore" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Kutuphane_Sistemi/.mvn/wrapper/maven-wrapper.properties" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Kutuphane_Sistemi/mvnw" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Kutuphane_Sistemi/mvnw.cmd" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Kutuphane_Sistemi/pom.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Kutuphane_Sistemi/src/main/java/com/example/kutuphane_sistemi/KutuphaneSistemiApplication.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Kutuphane_Sistemi/src/main/java/com/example/kutuphane_sistemi/controller/BookController.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Kutuphane_Sistemi/src/main/java/com/example/kutuphane_sistemi/dto/BookRequest.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Kutuphane_Sistemi/src/main/java/com/example/kutuphane_sistemi/entity/Book.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Kutuphane_Sistemi/src/main/java/com/example/kutuphane_sistemi/exception/GlobalExceptionHandler.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Kutuphane_Sistemi/src/main/java/com/example/kutuphane_sistemi/repository/BookRepository.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Kutuphane_Sistemi/src/main/java/com/example/kutuphane_sistemi/service/BookService.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Kutuphane_Sistemi/src/main/resources/application.properties" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Kutuphane_Sistemi/src/main/resources/static/index.html" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Kutuphane_Sistemi/src/test/java/com/example/kutuphane_sistemi/KutuphaneSistemiApplicationTests.java" afterDir="false" />
+    </list>
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$/Kutuphane_Sistemi" />
+  </component>
+  <component name="MavenImportPreferences">
+    <option name="generalSettings">
+      <MavenGeneralSettings>
+        <option name="mavenHomeTypeForPersistence" value="WRAPPER" />
+      </MavenGeneralSettings>
+    </option>
+  </component>
+  <component name="ProjectColorInfo">{
+  &quot;associatedIndex&quot;: 4,
+  &quot;fromUser&quot;: false
+}</component>
+  <component name="ProjectId" id="3EatlvEJ2XBpZoxBg130aGXQ0Bd" />
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent">{
+  &quot;keyToString&quot;: {
+    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.git.unshallow&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.typescript.service.memoryLimit.init&quot;: &quot;true&quot;,
+    &quot;codeWithMe.voiceChat.enabledByDefault&quot;: &quot;false&quot;,
+    &quot;git-widget-placeholder&quot;: &quot;master&quot;,
+    &quot;ignore.virus.scanning.warn.message&quot;: &quot;true&quot;,
+    &quot;kotlin-language-version-configured&quot;: &quot;true&quot;,
+    &quot;last_opened_file_path&quot;: &quot;C:/Users/USER/OneDrive/Masaüstü/Asiz Proje&quot;,
+    &quot;node.js.detected.package.eslint&quot;: &quot;true&quot;,
+    &quot;node.js.detected.package.tslint&quot;: &quot;true&quot;,
+    &quot;node.js.selected.package.eslint&quot;: &quot;(autodetect)&quot;,
+    &quot;node.js.selected.package.tslint&quot;: &quot;(autodetect)&quot;,
+    &quot;nodejs_package_manager_path&quot;: &quot;npm&quot;,
+    &quot;vue.rearranger.settings.migration&quot;: &quot;true&quot;
+  }
+}</component>
+  <component name="RunManager">
+    <configuration name="KutuphaneSistemiApplication" type="SpringBootApplicationConfigurationType" factoryName="Spring Boot" nameIsGenerated="true">
+      <option name="FRAME_DEACTIVATION_UPDATE_POLICY" value="UpdateClassesAndResources" />
+      <module name="Kutuphane_Sistemi" />
+      <option name="SPRING_BOOT_MAIN_CLASS" value="com.example.kutuphane_sistemi.KutuphaneSistemiApplication" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+  </component>
+  <component name="SharedIndexes">
+    <attachedChunks>
+      <set>
+        <option value="bundled-jdk-30f59d01ecdd-37e91769500f-intellij.indexing.shared.core-IU-261.24374.151" />
+        <option value="bundled-js-predefined-d6986cc7102b-31caf2ab9e3c-JavaScript-IU-261.24374.151" />
+      </set>
+    </attachedChunks>
+  </component>
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="380af771-3f25-4e4f-8e60-bf391203911a" name="Changes" comment="" />
+      <created>1780428662570</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1780428662570</updated>
+      <workItem from="1780428663701" duration="588000" />
+      <workItem from="1780430127587" duration="3844000" />
+    </task>
+    <servers />
+  </component>
+  <component name="TypeScriptGeneratedFilesManager">
+    <option name="version" value="3" />
+  </component>
+</project>
